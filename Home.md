@@ -1,1 +1,1 @@
-Welcome to the W6_SWR wiki!
+디프리케이티드 됐다~ 그거 잘 적어라 승은
